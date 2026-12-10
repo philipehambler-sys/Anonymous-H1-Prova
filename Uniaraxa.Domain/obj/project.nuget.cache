@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ulIpknM65SI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\32466\\Downloads\\Uniaraxa_API_Base_v2_\\Uniaraxa.Api.Base\\Uniaraxa.Domain\\Uniaraxa.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\32466\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.34\\microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\32466\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.34\\microsoft.windowsdesktop.app.ref.8.0.34.nupkg.sha512",
+    "C:\\Users\\32466\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.34\\microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
