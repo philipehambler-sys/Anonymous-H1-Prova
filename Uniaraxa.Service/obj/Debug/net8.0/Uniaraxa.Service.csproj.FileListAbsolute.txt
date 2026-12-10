@@ -1,0 +1,15 @@
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\bin\Debug\net8.0\Uniaraxa.Service.deps.json
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\bin\Debug\net8.0\Uniaraxa.Service.dll
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\bin\Debug\net8.0\Uniaraxa.Service.pdb
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\bin\Debug\net8.0\Uniaraxa.Domain.dll
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\bin\Debug\net8.0\Uniaraxa.Domain.pdb
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\Uniaraxa.Service.csproj.AssemblyReference.cache
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\Uniaraxa.Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\Uniaraxa.Service.AssemblyInfoInputs.cache
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\Uniaraxa.Service.AssemblyInfo.cs
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\Uniaraxa.Service.csproj.CoreCompileInputs.cache
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\Uniaraxa.06FB575C.Up2Date
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\Uniaraxa.Service.dll
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\refint\Uniaraxa.Service.dll
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\Uniaraxa.Service.pdb
+C:\Users\32466\Downloads\Uniaraxa_API_Base_v2_\Uniaraxa.Api.Base\Uniaraxa.Service\obj\Debug\net8.0\ref\Uniaraxa.Service.dll
